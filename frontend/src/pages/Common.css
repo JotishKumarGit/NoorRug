@@ -1,0 +1,124 @@
+
+/* This is for slider */
+.carousel,
+.carousel-inner,
+.carousel-item,
+.carousel-item img {
+  height: 100vh; 
+  object-fit: cover; 
+}
+
+
+/* This is Product */
+.product-card {
+    height: 100%;
+    border: none;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-wrapper {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-wrapper img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.image-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0px;
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+button.btn {
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+
+/* This is for faq */
+.faq-accordion .accordion-button {
+  background-color: #ffd500;
+  color: #000;
+  font-weight: 500;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+  background-color: #e6c200;
+  color: #000;
+}
+
+.faq-accordion .accordion-body {
+  background-color: #fff;
+  color: #333;
+  border-top: 1px solid #ffd500;
+}
+
+.faq-section h2 {
+  font-weight: bold;
+}
+
+
+/* This is for news letter */
+.newsletter-input {
+  border-radius: 0;
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+}
+
+.newsletter-input:focus {
+  border-color: #000;
+  box-shadow: none;
+}
+
+
+/* This is for testimonials */
+.testimonial-card {
+  border: 2px solid #ffd500;
+  background-color: #fff;
+  color: #000;
+  transition: transform 0.3s ease;
+  padding: 1rem;
+  min-height: 320px;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-avatar {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 2px solid #ffd500;
+}

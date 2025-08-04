@@ -1,0 +1,54 @@
+
+
+/* This is footer */
+.footer-section {
+  background-color: #ffffff;
+  color: #000;
+  padding: 40px 0 20px;
+}
+
+.footer-title {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+}
+
+.footer-icon {
+  margin-right: 10px;
+  color: #000;
+}
+
+.footer-social a {
+  font-size: 1.2rem;
+  margin-right: 15px;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #333;
+}
+
+.footer-bottom {
+  font-size: 0.85rem;
+  margin-top: 10px;
+  border-top: 1px solid #e1e1e1;
+  padding-top: 10px;
+}
